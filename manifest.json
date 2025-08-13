@@ -1,0 +1,145 @@
+{
+  "short_name": "Survey PWA",
+  "name": "Survey Progressive Web App",
+  "description": "A feature-rich survey application with offline capabilities",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-640x1136.png",
+      "sizes": "640x1136",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-750x1334.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-1242x2208.png",
+      "sizes": "1242x2208",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-1125x2436.png",
+      "sizes": "1125x2436",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-828x1792.png",
+      "sizes": "828x1792",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-1242x2688.png",
+      "sizes": "1242x2688",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-1536x2048.png",
+      "sizes": "1536x2048",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-1668x2224.png",
+      "sizes": "1668x2224",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-1668x2388.png",
+      "sizes": "1668x2388",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "splash-2048x2732.png",
+      "sizes": "2048x2732",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2196f3",
+  "background_color": "#f5f5f5",
+  "prefer_related_applications": false,
+  "categories": ["productivity", "utilities"],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Dashboard View"
+    },
+    {
+      "src": "screenshot2.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile View"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Survey",
+      "short_name": "New",
+      "description": "Create a new survey",
+      "url": "/new-survey"
+    },
+    {
+      "name": "My Surveys",
+      "short_name": "Surveys",
+      "description": "View your surveys",
+      "url": "/surveys"
+    }
+  ],
+  "handle_links": "preferred",
+  "edge_side_panel": {
+    "preferred_width": 440
+  },
+  "launch_handler": {
+    "client_mode": "focus-existing, auto"
+  },
+  "file_handlers": [
+    {
+      "action": "/file-handler",
+      "accept": {
+        "text/*": [".txt"]
+      },
+      "icons": [
+        {
+          "src": "/icons/document.png",
+          "sizes": "64x64",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    }
+  ]
+}
